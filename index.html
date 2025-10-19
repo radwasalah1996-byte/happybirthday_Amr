@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيد ميلاد عمرو 🎉</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="name" id="amrName">Amr</h1>
+
+    <div class="countdown" id="countdown">10</div>
+    <div class="confetti" id="confetti"></div>
+
+    <div class="choices">
+      <div class="choice" onclick="toggleContent('whoAmr')">⚖️</div>
+      <div class="choice" onclick="toggleContent('exposeAmr')">🔍</div>
+      <div class="choice" onclick="toggleContent('notMyBday')">🎂😉</div>
+    </div>
+
+    <div class="choice-content" id="whoAmr">
+      <h2>مين هو Amr</h2>
+      <p>عمرو اتولد في 20/10 — برج الميزان ⚖️</p>
+      <p>علامة عمرو: التوازن والانسجام، يقع في كوكب الزهرة 😉 وده معناه اننا بنقابل شاب بتاع بنات صرف</p>
+      <img src="https://i.postimg.cc/TwZnJ1pB/Whats-App-Image-2025-10-19-at-15-33-43-ef34d294.jpg" alt="Amr Birthday" class="choice-img">
+    </div>
+
+    <!-- محتوى كيفية فضح عمرو مع الصورة -->
+    <div class="choice-content" id="exposeAmr">
+      <h2>كيفية فضح عمرو</h2>
+      <p>شاهد قبل الحذف فضيحة عمرو صلاح</p>
+      <!-- الصورة اللي هتظهر أول -->
+      <img src="https://i.postimg.cc/q7mZxscg/fed.jpg" alt="Fed Image" class="choice-img" id="exposeImage" onclick="showExposeText()">
+      
+      <!-- النص المخفي لغاية ما يدوس على الصورة -->
+      <div class="expose-text" id="exposeText" style="display:none;">
+        <p>يا عمرو يا صلاح يا بتاع البنات<br>
+        دايمًا جنب البنات ليك محلات<br>
+        واحدة تقولك "هلو"، وانت تقول "هاه"<br>
+        والثانية تقول "فين؟"، وانت في السماط<br><br>
+        بتلف حوالين كل واحدة بالضحكة<br>
+        زي القمر لما يظهر في العتمة<br>
+        صاحبنا عمرو، قلبه قلب فاني<br>
+        مع البنات دايمًا، مين يقدر عليه ياني؟<br><br>
+        يا عمرو يا ملك الرومانسية والهزار<br>
+        لما تحاول تهرب، ترجع تاني للسوق والنهار<br>
+        بس احنا بنحبك كده ضحكة وهزار<br>
+        بس خلي بالك من البنات يا معلم النهار</p>
+      </div>
+    </div>
+
+    <div class="choice-content" id="notMyBday">
+      <h2>مش أنا عيد ميلادي النهارده</h2>
+      <img src="https://i.postimg.cc/4NjjHQfw/amr.jpg" alt="Amr Birthday" class="choice-img">
+      <p>مش أنا عيد ميلادي النهارده 🎂😉</p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+<script>
+// دالة تظهر النص لما يدوس على الصورة
+function showExposeText(){
+  document.getElementById('exposeText').style.display = 'block';
+}
+</script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
